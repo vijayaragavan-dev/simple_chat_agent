@@ -57,3 +57,6 @@ Streamlit will show a local URL (usually http://localhost:8501). Open it in your
 6. The conversation is kept in Streamlit session state while the session is active.
 
 The API key stays on the Python server side; it is not placed in frontend JavaScript.
+
+##live
+https://simplechatagent.streamlit.app/
